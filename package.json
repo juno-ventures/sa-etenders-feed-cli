@@ -1,0 +1,21 @@
+{
+  "name": "sa-etenders-feed-cli",
+  "version": "0.1.0",
+  "description": "CLI and MCP setup for South African government tenders from National Treasury eTenders via the juno-ventures/sa-etenders-feed Apify Actor",
+  "type": "module",
+  "license": "MIT",
+  "author": "Juno Ventures",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/juno-ventures/sa-etenders-feed-cli.git"
+  },
+  "bin": {
+    "sa-tenders": "bin/sa-tenders.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}
